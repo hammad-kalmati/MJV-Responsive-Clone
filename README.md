@@ -1,2 +1,2 @@
 # MJV-Responsive-Clone
-This repo contains responsive mjv-clone.
+This repo contains responsive MJV clone.

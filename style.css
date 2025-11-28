@@ -1,0 +1,96 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: aqua;
+}
+
+header {
+    height: 75px;
+    display: flex;
+    position: sticky;
+    top: 0px;
+    /*/backdrop-filter: blur(10px);/*/
+    background-color: black;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 12px;
+}
+
+/*/ MJV LOGO /*/
+.mjv-logo {
+    cursor: pointer;
+}
+
+/*/ HEADER NAVIGATION /*/
+nav {}
+
+/*/ HEADER NAVIGATION > UL /*/
+nav ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    color: white;
+    gap: 30px;
+}
+
+/*/ HEADER NAVIGATION > UL > LI /*/
+ul li {
+    cursor: pointer;
+    font-size: 17px;
+}
+
+/*/ HEADER NAVIGATION > UL > LI HOVER /*/
+ul li:hover {
+    text-decoration: underline;
+}
+
+/*/ CONTACT US BUTTON /*/
+.contact-us-btn {
+    border: 1px solid #292929;
+    padding: 13px 27px;
+    border-radius: 10px;
+    background-color: #151515;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+}
+
+/*/ CONTACT US BUTTON HOVER /*/
+.contact-us-btn:hover {
+    outline: 1px solid white;
+}
+
+/*/ CUSTOM CONTAINER /*/
+.custom-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+/*/ CUSTOM CONTAINER /*/
+.custom-container h2 {
+    font-size: 45px;
+    color: white;
+}
+
+/*/ DISCUSS BUTTON /*/
+.discuss-btn {
+    border: 1px solid white;
+    padding: 15px 100px;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 15px;
+    color: black;
+    cursor: pointer;
+}
+
+/*/ DISCUSS BUTTON HOVER /*/
+.discuss-btn:hover {
+    border: 1px solid black;
+}
